@@ -36,9 +36,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c75532d37a87f39cb61eabd58333b39895cf3a69
+source-git-commit: 1bd2c11ec0744af06004969d95344e421b7884bc
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1345'
 ht-degree: 0%
 ---
 # Modèles - Aperçu
@@ -83,9 +83,11 @@ Les tactiques de funnel supérieures sont souvent moins créditées dans un mod�
 * Quels médias et tactiques marketing ont contribué à l’objectif de la version supérieure de funnel ?
 * Quelles sont les tactiques marketing et les médias qui ont eu un impact indirect sur l’objectif de conversion ? Les poids supérieurs du modèle funnel sont une entrée du modèle funnel inférieur qui donne un poids supérieur aux médias et aux tactiques marketing, le cas échéant.
 
+Vous configurez la modélisation funnel complète lorsque vous [créez un modèle](#build-models).
+
 ## Créer des modèles
 
-Pour créer un modèle, utilisez le flux de configuration du modèle guidé pas à pas de Marketing Campaign Analytics disponible lorsque vous sélectionnez **[!UICONTROL Open model canvas]**. Voir [Créer des modèles](build.md) pour plus d’informations.
+Pour créer un modèle, utilisez le flux de configuration de modèle guidé pas à pas de Marketing Campaign Analytics disponible lorsque vous sélectionnez **[!UICONTROL Open model canvas]**. Voir [Créer des modèles](build.md) pour plus d’informations.
 
 ## Gestion des modèles
 
@@ -99,7 +101,7 @@ Pour afficher un tableau de vos modèles actuels, dans l’interface de Marketin
 
    | Nom de la colonne | Détails |
    |---|---|
-   | **[!UICONTROL Name]** | Nom du modèle. Si un modèle est activé pour la modélisation funnel complète, une page [!BADGE Full funnel]{type=Informative} s’affiche. |
+   | **[!UICONTROL Name]** | Nom du modèle. Si un modèle est activé pour la modélisation funnel complète, une page [!BADGE funnel complète]{type=Informative} s’affiche. |
    | **[!UICONTROL Description]** | Description du modèle. |
    | **[!UICONTROL Conversion event]** | Conversion sélectionnée pour le modèle. |
    | **[!UICONTROL Run frequency]** | Fréquence d’exécution de l’entraînement du modèle. |
@@ -114,11 +116,11 @@ Pour afficher un tableau de vos modèles actuels, dans l’interface de Marketin
 
    Dans le tableau ci-dessous :
 
-   * ![Coche](/help/assets/icons/Checkmark.svg) - Indique la réussite de l’exécution d’une étape dans le cycle de vie du modèle.
-   * ![Horloge](/help/assets/icons/Clock.svg) - Indique l’exécution en cours d’une étape du cycle de vie du modèle.
-   * ![Fermer](/help/assets/icons/Close.svg) - indique l’échec de l’exécution d’une étape dans le cycle de vie du modèle.
+   * ![Coche](/help/assets/icons/Checkmark.svg) - Indique une exécution réussie d’une étape dans le cycle de vie du modèle.
+   * ![Horloge](/help/assets/icons/Clock.svg) - indique l’exécution en cours d’une étape du cycle de vie du modèle.
+   * ![Fermer](/help/assets/icons/Close.svg) - indique l’échec de l’exécution d’une étape du cycle de vie du modèle.
 
-   | État | [Créer](/help/models/build.md) | [Train](/help/models/train-score.md#train) | [Score](/help/models/train-score.md#score) | [Recycler](/help/models/train-score.md#train) | [Score](/help/models/train-score.md#score) |
+   | État | [Build](/help/models/build.md) | [Entraînement](/help/models/train-score.md#train) | [Score](/help/models/train-score.md#score) | [Recycler](/help/models/train-score.md#train) | [Score](/help/models/train-score.md#score) |
    |---|:---:|:---:|:---:|:---:|:---:|
    | En cours | ![Coche](/help/assets/icons/Checkmark.svg) | | | | |
    | En cours | ![Coche](/help/assets/icons/Checkmark.svg) | ![Horloge](/help/assets/icons/Clock.svg) | | | |
@@ -136,7 +138,7 @@ Pour afficher un tableau de vos modèles actuels, dans l’interface de Marketin
 
    {style="table-layout:fixed"}
 
-1. Pour modifier les colonnes affichées pour la liste, sélectionnez ![Paramètres des colonnes](/help/assets/icons/ColumnSetting.svg) et activez/désactivez les colonnes sur ![Vérifier](/help/assets/icons/Checkmark.svg).
+1. Pour modifier les colonnes affichées pour la liste, sélectionnez ![Paramètres des colonnes](/help/assets/icons/ColumnSetting.svg) et activez/désactivez les colonnes ![Cocher](/help/assets/icons/Checkmark.svg).
 
 Vous pouvez effectuer les actions suivantes sur un modèle spécifique.
 
@@ -149,7 +151,7 @@ Pour afficher les informations d’un modèle :
 1. Sélectionnez ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]** dans le rail de gauche.
 1. Sélectionnez le nom du modèle.
 
-Vous êtes redirigé vers [&#x200B; Model Insights &#x200B;](insights.md).
+Vous êtes redirigé vers [Model Insights](insights.md).
 
 ### Afficher les détails
 
@@ -157,7 +159,7 @@ Pour afficher plus de détails sur un modèle :
 
 1. Sélectionnez ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]** dans le rail de gauche.
 
-1. Sélectionnez ![Infos](/help/assets/icons/Info.svg) pour qu’un modèle affiche un pop-up avec des détails tels que **[!UICONTROL Description]**, **[!UICONTROL Run frequency]**, **[!UICONTROL Last run status]**, **[!UICONTROL Spend share]**, etc.
+1. Sélectionnez ![Infos](/help/assets/icons/Info.svg) pour un modèle afin d’afficher un pop-up avec des détails tels que **[!UICONTROL Description]**, **[!UICONTROL Run frequency]**, **[!UICONTROL Last run status]**, **[!UICONTROL Spend share]**, etc.
 
 
 
@@ -170,7 +172,7 @@ Vous pouvez rapidement dupliquer un modèle.
 
 1. Sélectionnez ![Plus](/help/assets/icons/More.svg) pour un modèle, puis sélectionnez **[!UICONTROL Duplicate]** dans le menu contextuel.
 
-Vous êtes redirigé vers les étapes de création d’un modèle, avec un nom proposé composé du nom du modèle d’origine suivi de **[!UICONTROL (Copy)] (_n_)**.
+Vous êtes redirigé vers les étapes de création d’un modèle, avec un nom proposé composé du nom du modèle d’origine suivi de **[!UICONTROL (Copy)](_n_)**.
 
 ### Modifier
 
@@ -184,26 +186,26 @@ Vous pouvez modifier le nom, la description, la planification de l’entraîneme
 
    ![Modifier un modèle](../assets/model-edit.png)
 
-   * Saisissez un nouveau **[!UICONTROL Name]** et une nouvelle **[!UICONTROL Description]**.
+   * Saisissez un nouveau **[!UICONTROL Name]** et **[!UICONTROL Description]**.
 
    * Pour activer la planification, activez **[!UICONTROL Enable schedule model training and scoring]**. Vous pouvez uniquement activer la planification pour les modèles entraînés et notés.
 
      1. Sélectionner un **[!UICONTROL Scoring frequency]** :
 
-        * **[!UICONTROL Daily]** : saisissez une heure valide (par exemple, `10:00 am`) ou utilisez ![Horloge](/help/assets/icons/Clock.svg) pour définir l’heure.
-        * **[!UICONTROL Weekly]** : sélectionnez un jour de la semaine et saisissez une heure valide (par exemple, `10:00 am`) ou utilisez ![Horloge](/help/assets/icons/Clock.svg) pour définir l’heure.
+        * **[!UICONTROL Daily]** : saisissez une heure valide (par exemple `10:00 am`) ou utilisez ![Horloge](/help/assets/icons/Clock.svg) pour définir l’heure.
+        * **[!UICONTROL Weekly]** : sélectionnez un jour de la semaine et saisissez une heure valide (par exemple `10:00 am`) ou utilisez ![Horloge](/help/assets/icons/Clock.svg) pour définir l’heure.
         * **[!UICONTROL Monthly]** : sélectionnez un jour du mois dans le menu déroulant Exécuter sur chaque et saisissez une heure valide (par exemple `10:00 am`) ou utilisez ![Horloge](/help/assets/icons/Clock.svg) pour définir l’heure.
 
      1. Sélectionnez un **[!UICONTROL Training frequency]** dans le menu déroulant : **[!UICONTROL Monthly]**, **[!UICONTROL Quarterly]**, **[!UICONTROL Yearly]** ou **[!UICONTROL None]**.
 
-   * Si le modèle funnel complet est activé, l’option Désactiver l’attribution funnel complète est visible. Vous ne pouvez pas modifier ce paramètre.
+   * Si le modèle funnel complet est activé, l’option **[!UICONTROL Enable full funnel attribution]** est désactivée. Vous ne pouvez pas désactiver la modélisation funnel complète une fois que l’option est activée sur un modèle.
 
    * Pour [rendre les données de score disponibles pour Customer Journey Analytics](build.md#customer-journey-analytics), sélectionnez **[!UICONTROL Enable scores for Customer Journey Analytics]**.
 
      Une fois que les scores sont activés pour Customer Journey Analytics, vous ne pouvez pas désactiver ce paramètre à moins que le modèle ne soit supprimé.
 
-   * Pour mettre à jour les [champs de rapport d’informations granulaires](/help/models/build.md#granular-insights-reporting-fields), dans la section **[!UICONTROL Granular Insights Reporting Fields]** :
-     1. Sélectionnez un ou plusieurs champs harmonisés à partir des **[!UICONTROL _Sélectionner les champs harmonisés_]** sous **[!UICONTROL Includes]**. Les champs harmonisés sélectionnés sont ajoutés au panneau.
+   * Pour mettre à jour les [champs granulaires de rapport d’informations](/help/models/build.md#granular-insights-reporting-fields), dans la section **[!UICONTROL Granular Insights Reporting Fields]** :
+     1. Sélectionnez un ou plusieurs champs harmonisés parmi les **[!UICONTROL _Sélectionnez les champs harmonisés_]** sous **[!UICONTROL Includes]**. Les champs harmonisés sélectionnés sont ajoutés au panneau.
      1. Sélectionnez **[!UICONTROL *Champ harmonisé&#x200B;*]**![CrossSize100](/help/assets/icons/CrossSize100.svg) pour supprimer un champ harmonisé du conteneur avec les champs harmonisés sélectionnés.
      1. Sélectionnez **[!UICONTROL Clear all]** pour supprimer tous les champs harmonisés sélectionnés.
 
@@ -216,11 +218,11 @@ Vous pouvez modifier le nom, la description, la planification de l’entraîneme
 
 ### Entraîner
 
-Recyclez un modèle lorsque vous souhaitez inclure de nouvelles données de facteur et de marketing incrémentiel. Pour plus d’informations, voir [Modèles de formation et de notation](train-score.md#train).
+Recyclez un modèle lorsque vous souhaitez inclure de nouvelles données de facteur et de marketing incrémentiel. Voir [Entraîner et noter des modèles](train-score.md#train) pour plus d&#39;informations.
 
 ### Score
 
-Vous pouvez attribuer un score incrémentiel à un modèle en fonction de nouvelles données marketing ou attribuer un score à un modèle pour une période spécifique. Pour plus d’informations, voir [Modèles de formation et de notation](train-score.md#score).
+Vous pouvez attribuer un score incrémentiel à un modèle en fonction de nouvelles données marketing ou attribuer un score à un modèle pour une période spécifique. Voir [Entraîner et noter des modèles](train-score.md#score) pour plus d&#39;informations.
 
 ### Suppression de modèles
 
@@ -228,11 +230,11 @@ Pour supprimer un modèle :
 
 1. Sélectionnez ![FileData](/help/assets/icons/FileData.svg) **[!UICONTROL Models]** dans le rail de gauche.
 1. Sélectionnez ![Plus](/help/assets/icons/More.svg) pour un modèle, puis sélectionnez **[!UICONTROL Delete]** dans le menu contextuel. Vous pouvez également sélectionner ![Supprimer](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]** dans la barre d’actions bleue.
-1. Sélectionnez **[!UICONTROL Delete]** dans la boîte de dialogue de confirmation de **[!UICONTROL Delete model]** pour supprimer le modèle. Sélectionnez **[!UICONTROL Cancel]** pour annuler.
+1. Sélectionnez **[!UICONTROL Delete]** dans la boîte de dialogue de confirmation **[!UICONTROL Delete model]** pour supprimer le modèle. Sélectionnez **[!UICONTROL Cancel]** pour annuler.
 
 Pour supprimer plusieurs modèles :
 
 1. Sélectionnez plusieurs modèles.
 1. Dans la barre d’actions bleue, sélectionnez ![Supprimer](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]** pour supprimer les modèles.
-1. Sélectionnez **[!UICONTROL Delete]** dans la boîte de dialogue de confirmation **[!UICONTROL Delete *x *models]**&#x200B;pour supprimer les modèles. Sélectionnez **[!UICONTROL Cancel]**&#x200B;pour annuler.
+1. Sélectionnez **[!UICONTROL Delete]** dans la boîte de dialogue de confirmation **[!UICONTROL Delete *x *modèles]**pour supprimer les modèles. Sélectionnez **[!UICONTROL Cancel]**pour annuler.
 
